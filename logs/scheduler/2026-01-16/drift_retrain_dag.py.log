@@ -1,0 +1,1216 @@
+[2026-01-16T05:32:10.835+0000] {processor.py:157} INFO - Started process (PID=183) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:32:10.836+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:32:10.837+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:32:10.837+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:32:10.897+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:32:10.891+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:32:10.898+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:32:10.924+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.092 seconds
+[2026-01-16T05:32:41.073+0000] {processor.py:157} INFO - Started process (PID=195) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:32:41.074+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:32:41.075+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:32:41.075+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:32:41.098+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:32:41.094+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:32:41.099+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:32:41.119+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.049 seconds
+[2026-01-16T05:33:11.314+0000] {processor.py:157} INFO - Started process (PID=207) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:33:11.315+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:33:11.317+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:33:11.316+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:33:11.343+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:33:11.339+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:33:11.344+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:33:11.369+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.057 seconds
+[2026-01-16T05:33:41.509+0000] {processor.py:157} INFO - Started process (PID=219) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:33:41.510+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:33:41.511+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:33:41.511+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:33:41.538+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:33:41.533+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:33:41.539+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:33:41.562+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.056 seconds
+[2026-01-16T05:34:11.770+0000] {processor.py:157} INFO - Started process (PID=232) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:34:11.771+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:34:11.772+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:34:11.772+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:34:11.794+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:34:11.790+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:34:11.794+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:34:11.815+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.046 seconds
+[2026-01-16T05:34:42.015+0000] {processor.py:157} INFO - Started process (PID=244) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:34:42.016+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:34:42.017+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:34:42.016+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:34:42.038+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:34:42.034+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:34:42.038+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:34:42.057+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.045 seconds
+[2026-01-16T05:35:12.383+0000] {processor.py:157} INFO - Started process (PID=256) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:35:12.383+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:35:12.384+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:35:12.384+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:35:12.428+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:35:12.423+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:35:12.429+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:35:12.446+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.066 seconds
+[2026-01-16T05:35:42.572+0000] {processor.py:157} INFO - Started process (PID=268) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:35:42.572+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:35:42.573+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:35:42.573+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:35:42.597+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:35:42.593+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:35:42.598+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:35:42.624+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.055 seconds
+[2026-01-16T05:36:12.817+0000] {processor.py:157} INFO - Started process (PID=280) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:36:12.818+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:36:12.819+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:36:12.819+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:36:12.845+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:36:12.839+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:36:12.846+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:36:12.865+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.050 seconds
+[2026-01-16T05:36:43.020+0000] {processor.py:157} INFO - Started process (PID=292) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:36:43.021+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:36:43.022+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:36:43.022+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:36:43.044+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:36:43.040+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:36:43.045+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:36:43.062+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.044 seconds
+[2026-01-16T05:37:13.272+0000] {processor.py:157} INFO - Started process (PID=305) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:37:13.273+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:37:13.274+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:37:13.274+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:37:13.305+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:37:13.300+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:37:13.306+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:37:13.326+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.057 seconds
+[2026-01-16T05:37:43.475+0000] {processor.py:157} INFO - Started process (PID=317) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:37:43.475+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:37:43.476+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:37:43.476+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:37:43.500+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:37:43.496+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:37:43.501+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:37:43.520+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.048 seconds
+[2026-01-16T05:38:13.696+0000] {processor.py:157} INFO - Started process (PID=330) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:38:13.698+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:38:13.699+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:38:13.698+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:38:13.720+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:38:13.716+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:38:13.721+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:38:13.739+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.045 seconds
+[2026-01-16T05:38:43.897+0000] {processor.py:157} INFO - Started process (PID=343) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:38:43.898+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:38:43.899+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:38:43.898+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:38:43.920+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:38:43.916+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:38:43.921+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:38:43.939+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.044 seconds
+[2026-01-16T05:39:14.111+0000] {processor.py:157} INFO - Started process (PID=355) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:39:14.112+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:39:14.113+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:39:14.113+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:39:14.136+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:39:14.132+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:39:14.137+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:39:14.156+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.047 seconds
+[2026-01-16T05:39:44.317+0000] {processor.py:157} INFO - Started process (PID=367) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:39:44.318+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:39:44.319+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:39:44.319+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:39:44.343+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:39:44.339+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:39:44.344+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:39:44.364+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.050 seconds
+[2026-01-16T05:40:14.529+0000] {processor.py:157} INFO - Started process (PID=379) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:40:14.530+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:40:14.532+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:14.532+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:40:14.558+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:14.554+0000] {dagbag.py:347} ERROR - Failed to import: /opt/airflow/dags/drift_retrain_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.10/site-packages/airflow/models/dagbag.py", line 343, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 883, in exec_module
+  File "<frozen importlib._bootstrap>", line 241, in _call_with_frames_removed
+  File "/opt/airflow/dags/drift_retrain_dag.py", line 26, in <module>
+    load_dotenv(os.path.join(PROJECT_ROOT, ".env"))
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 346, in load_dotenv
+    return dotenv.set_as_environment_variables()
+  File "/home/airflow/.local/lib/python3.10/site-packages/dotenv/main.py", line 98, in set_as_environment_variables
+    os.environ[k] = v
+  File "/usr/local/lib/python3.10/os.py", line 686, in __setitem__
+    putenv(key, value)
+ValueError: embedded null byte
+[2026-01-16T05:40:14.558+0000] {processor.py:841} WARNING - No viable dags retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:40:14.581+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.056 seconds
+[2026-01-16T05:40:44.745+0000] {processor.py:157} INFO - Started process (PID=399) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:40:44.746+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:40:44.747+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:44.746+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:40:44.779+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:40:44.796+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:40:45.006+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:45.006+0000] {manager.py:501} INFO - Created Permission View: can read on DAG:drift_monitoring_retrain
+[2026-01-16T05:40:45.019+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:45.019+0000] {manager.py:501} INFO - Created Permission View: can edit on DAG:drift_monitoring_retrain
+[2026-01-16T05:40:45.029+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:45.028+0000] {manager.py:501} INFO - Created Permission View: can delete on DAG:drift_monitoring_retrain
+[2026-01-16T05:40:45.043+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:45.043+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:40:45.053+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:45.053+0000] {dag.py:2929} INFO - Creating ORM DAG for drift_monitoring_retrain
+[2026-01-16T05:40:45.065+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:40:45.065+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-15T00:00:00+00:00, run_after=2026-01-16T00:00:00+00:00
+[2026-01-16T05:40:45.092+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.350 seconds
+[2026-01-16T05:41:15.295+0000] {processor.py:157} INFO - Started process (PID=411) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:41:15.296+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:41:15.298+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:41:15.297+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:41:15.328+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:41:15.333+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:41:15.361+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:41:15.361+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:41:15.387+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:41:15.386+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-15T00:00:00+00:00, run_after=2026-01-16T00:00:00+00:00
+[2026-01-16T05:41:15.410+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.117 seconds
+[2026-01-16T05:42:11.202+0000] {processor.py:157} INFO - Started process (PID=184) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:42:11.202+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:42:11.204+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:42:11.203+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:42:11.243+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:42:11.257+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:42:11.487+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:42:11.487+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:42:11.653+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:42:11.652+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-15T00:00:00+00:00, run_after=2026-01-16T00:00:00+00:00
+[2026-01-16T05:42:11.699+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.500 seconds
+[2026-01-16T05:42:41.940+0000] {processor.py:157} INFO - Started process (PID=196) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:42:41.941+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:42:41.942+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:42:41.942+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:42:41.973+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:42:41.979+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:42:42.021+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:42:42.021+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:42:42.045+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:42:42.045+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-15T00:00:00+00:00, run_after=2026-01-16T00:00:00+00:00
+[2026-01-16T05:42:42.068+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.130 seconds
+[2026-01-16T05:43:12.156+0000] {processor.py:157} INFO - Started process (PID=226) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:43:12.157+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:43:12.159+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:43:12.158+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:43:12.195+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:43:12.202+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:43:12.237+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:43:12.237+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:43:12.265+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:43:12.265+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:43:12.291+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.140 seconds
+[2026-01-16T05:43:42.476+0000] {processor.py:157} INFO - Started process (PID=488) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:43:42.477+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:43:42.480+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:43:42.478+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:43:42.523+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:43:42.530+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:43:42.582+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:43:42.582+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:43:42.903+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:43:42.903+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:43:42.928+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.454 seconds
+[2026-01-16T05:44:13.196+0000] {processor.py:157} INFO - Started process (PID=677) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:44:13.197+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:44:13.199+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:44:13.198+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:44:13.242+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:44:13.266+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:44:13.567+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:44:13.567+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:44:13.612+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:44:13.612+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:44:13.645+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.452 seconds
+[2026-01-16T05:44:43.821+0000] {processor.py:157} INFO - Started process (PID=721) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:44:43.822+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:44:43.823+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:44:43.823+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:44:44.069+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:44:44.074+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:44:44.098+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:44:44.098+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:44:44.120+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:44:44.119+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:44:44.141+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.322 seconds
+[2026-01-16T05:45:14.197+0000] {processor.py:157} INFO - Started process (PID=733) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:45:14.198+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:45:14.200+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:45:14.199+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:45:14.227+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:45:14.233+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:45:14.261+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:45:14.261+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:45:14.287+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:45:14.287+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:45:14.327+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.133 seconds
+[2026-01-16T05:45:44.522+0000] {processor.py:157} INFO - Started process (PID=745) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:45:44.523+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:45:44.524+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:45:44.524+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:45:44.551+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:45:44.556+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:45:44.582+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:45:44.582+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:45:44.605+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:45:44.604+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:45:44.626+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.106 seconds
+[2026-01-16T05:46:14.779+0000] {processor.py:157} INFO - Started process (PID=750) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:46:14.780+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:46:14.782+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:46:14.781+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:46:14.821+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:46:14.828+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:46:14.866+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:46:14.866+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:46:14.897+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:46:14.897+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:46:14.927+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.152 seconds
+[2026-01-16T05:46:45.092+0000] {processor.py:157} INFO - Started process (PID=762) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:46:45.093+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:46:45.094+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:46:45.094+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:46:45.122+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:46:45.128+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:46:45.155+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:46:45.155+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:46:45.180+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:46:45.180+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:46:45.205+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T05:47:15.442+0000] {processor.py:157} INFO - Started process (PID=774) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:47:15.443+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:47:15.444+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:47:15.443+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:47:15.480+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:47:15.487+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:47:15.517+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:47:15.517+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:47:15.540+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:47:15.540+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:47:15.562+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.124 seconds
+[2026-01-16T05:47:45.646+0000] {processor.py:157} INFO - Started process (PID=786) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:47:45.647+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:47:45.648+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:47:45.648+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:47:45.683+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:47:45.690+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:47:45.725+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:47:45.725+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:47:45.753+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:47:45.753+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:47:45.776+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.132 seconds
+[2026-01-16T05:48:15.961+0000] {processor.py:157} INFO - Started process (PID=805) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:48:15.962+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:48:15.964+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:48:15.963+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:48:15.999+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:48:16.005+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:48:16.036+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:48:16.036+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:48:16.065+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:48:16.065+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:48:16.088+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.130 seconds
+[2026-01-16T05:48:46.175+0000] {processor.py:157} INFO - Started process (PID=818) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:48:46.176+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:48:46.178+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:48:46.177+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:48:46.208+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:48:46.215+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:48:46.245+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:48:46.245+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:48:46.267+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:48:46.267+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:48:46.293+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.121 seconds
+[2026-01-16T05:49:16.493+0000] {processor.py:157} INFO - Started process (PID=830) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:49:16.493+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:49:16.494+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:49:16.494+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:49:16.524+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:49:16.530+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:49:16.556+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:49:16.556+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:49:16.580+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:49:16.580+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:49:16.604+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.114 seconds
+[2026-01-16T05:49:46.707+0000] {processor.py:157} INFO - Started process (PID=842) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:49:46.708+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:49:46.709+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:49:46.709+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:49:46.737+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:49:46.745+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:49:46.776+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:49:46.775+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:49:46.799+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:49:46.799+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:49:46.823+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T05:50:16.990+0000] {processor.py:157} INFO - Started process (PID=854) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:50:16.991+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:50:16.993+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:50:16.993+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:50:17.023+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:50:17.030+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:50:17.061+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:50:17.061+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:50:17.085+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:50:17.085+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:50:17.114+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.126 seconds
+[2026-01-16T05:50:47.198+0000] {processor.py:157} INFO - Started process (PID=866) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:50:47.199+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:50:47.201+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:50:47.200+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:50:47.230+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:50:47.236+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:50:47.266+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:50:47.265+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:50:47.307+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:50:47.306+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:50:47.348+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.152 seconds
+[2026-01-16T05:51:17.531+0000] {processor.py:157} INFO - Started process (PID=878) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:51:17.532+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:51:17.533+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:51:17.533+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:51:17.560+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:51:17.565+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:51:17.593+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:51:17.593+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:51:17.620+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:51:17.620+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:51:17.645+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.117 seconds
+[2026-01-16T05:51:47.766+0000] {processor.py:157} INFO - Started process (PID=890) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:51:47.767+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:51:47.768+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:51:47.768+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:51:47.801+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:51:47.806+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:51:47.837+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:51:47.836+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:51:47.859+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:51:47.859+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:51:47.884+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.120 seconds
+[2026-01-16T05:52:18.070+0000] {processor.py:157} INFO - Started process (PID=903) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:52:18.072+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:52:18.074+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:52:18.074+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:52:18.101+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:52:18.111+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:52:18.140+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:52:18.140+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:52:18.163+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:52:18.163+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:52:18.187+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T05:52:48.284+0000] {processor.py:157} INFO - Started process (PID=915) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:52:48.286+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:52:48.287+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:52:48.286+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:52:48.318+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:52:48.326+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:52:48.356+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:52:48.356+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:52:48.383+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:52:48.383+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:52:48.406+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.125 seconds
+[2026-01-16T05:53:18.599+0000] {processor.py:157} INFO - Started process (PID=928) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:53:18.600+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:53:18.601+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:53:18.601+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:53:18.637+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:53:18.643+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:53:18.713+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:53:18.712+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:53:18.749+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:53:18.748+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:53:18.793+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.196 seconds
+[2026-01-16T05:53:49.012+0000] {processor.py:157} INFO - Started process (PID=941) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:53:49.013+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:53:49.014+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:53:49.014+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:53:49.045+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:53:49.051+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:53:49.082+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:53:49.081+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:53:49.106+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:53:49.106+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:53:49.134+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.125 seconds
+[2026-01-16T05:54:19.215+0000] {processor.py:157} INFO - Started process (PID=953) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:54:19.217+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:54:19.219+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:54:19.218+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:54:19.253+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:54:19.258+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:54:19.293+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:54:19.293+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:54:19.321+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:54:19.321+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:54:19.346+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.134 seconds
+[2026-01-16T05:54:49.542+0000] {processor.py:157} INFO - Started process (PID=966) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:54:49.543+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:54:49.544+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:54:49.544+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:54:49.571+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:54:49.578+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:54:49.605+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:54:49.605+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:54:49.630+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:54:49.629+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:54:49.652+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.112 seconds
+[2026-01-16T05:55:19.764+0000] {processor.py:157} INFO - Started process (PID=978) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:55:19.766+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:55:19.768+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:55:19.767+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:55:19.806+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:55:19.812+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:55:19.845+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:55:19.845+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:55:19.872+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:55:19.872+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:55:19.894+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.133 seconds
+[2026-01-16T05:55:50.062+0000] {processor.py:157} INFO - Started process (PID=990) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:55:50.063+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:55:50.064+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:55:50.064+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:55:50.093+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:55:50.100+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:55:50.129+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:55:50.129+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:55:50.153+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:55:50.153+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:55:50.178+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T05:56:20.290+0000] {processor.py:157} INFO - Started process (PID=1002) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:56:20.291+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:56:20.292+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:56:20.292+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:56:20.326+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:56:20.335+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:56:20.373+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:56:20.373+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:56:20.396+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:56:20.396+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:56:20.419+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.132 seconds
+[2026-01-16T05:56:50.602+0000] {processor.py:157} INFO - Started process (PID=1014) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:56:50.604+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:56:50.605+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:56:50.605+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:56:50.637+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:56:50.646+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:56:50.706+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:56:50.706+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:56:50.747+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:56:50.746+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:56:50.771+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.171 seconds
+[2026-01-16T05:57:20.873+0000] {processor.py:157} INFO - Started process (PID=1027) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:57:20.874+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:57:20.875+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:57:20.875+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:57:20.904+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:57:20.911+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:57:20.941+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:57:20.941+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:57:20.967+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:57:20.966+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:57:20.991+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.121 seconds
+[2026-01-16T05:57:51.174+0000] {processor.py:157} INFO - Started process (PID=1039) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:57:51.175+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:57:51.176+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:57:51.176+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:57:51.207+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:57:51.215+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:57:51.244+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:57:51.244+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:57:51.269+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:57:51.269+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:57:51.294+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.122 seconds
+[2026-01-16T05:58:21.391+0000] {processor.py:157} INFO - Started process (PID=1051) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:58:21.392+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:58:21.393+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:58:21.393+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:58:21.422+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:58:21.430+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:58:21.459+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:58:21.459+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:58:21.484+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:58:21.484+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:58:21.507+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T05:58:51.686+0000] {processor.py:157} INFO - Started process (PID=1064) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:58:51.686+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:58:51.688+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:58:51.687+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:58:51.716+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:58:51.722+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:58:51.750+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:58:51.750+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:58:51.775+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:58:51.775+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:58:51.801+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.118 seconds
+[2026-01-16T05:59:21.902+0000] {processor.py:157} INFO - Started process (PID=1076) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:59:21.903+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:59:21.905+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:59:21.905+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:59:21.933+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:59:21.940+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:59:21.969+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:59:21.969+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:59:21.994+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:59:21.994+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:59:22.018+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.118 seconds
+[2026-01-16T05:59:52.190+0000] {processor.py:157} INFO - Started process (PID=1088) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:59:52.191+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T05:59:52.191+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:59:52.191+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:59:52.218+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T05:59:52.224+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T05:59:52.251+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:59:52.251+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T05:59:52.275+0000] {logging_mixin.py:151} INFO - [2026-01-16T05:59:52.275+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T05:59:52.298+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.110 seconds
+[2026-01-16T06:00:22.399+0000] {processor.py:157} INFO - Started process (PID=1100) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:00:22.400+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:00:22.401+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:00:22.401+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:00:22.427+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:00:22.436+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:00:22.464+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:00:22.463+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:00:22.488+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:00:22.488+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:00:22.512+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T06:00:52.681+0000] {processor.py:157} INFO - Started process (PID=1113) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:00:52.682+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:00:52.683+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:00:52.683+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:00:52.709+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:00:52.714+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:00:52.740+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:00:52.739+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:00:52.763+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:00:52.763+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:00:52.784+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.106 seconds
+[2026-01-16T06:01:22.903+0000] {processor.py:157} INFO - Started process (PID=1125) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:01:22.904+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:01:22.905+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:01:22.904+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:01:22.933+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:01:22.939+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:01:22.967+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:01:22.967+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:01:22.991+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:01:22.991+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:01:23.013+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.113 seconds
+[2026-01-16T06:01:53.179+0000] {processor.py:157} INFO - Started process (PID=1137) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:01:53.180+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:01:53.181+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:01:53.180+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:01:53.210+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:01:53.217+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:01:53.244+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:01:53.244+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:01:53.269+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:01:53.269+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:01:53.292+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T06:02:23.425+0000] {processor.py:157} INFO - Started process (PID=1149) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:02:23.426+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:02:23.427+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:02:23.427+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:02:23.458+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:02:23.464+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:02:23.491+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:02:23.491+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:02:23.516+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:02:23.516+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:02:23.536+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.113 seconds
+[2026-01-16T06:02:53.676+0000] {processor.py:157} INFO - Started process (PID=1161) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:02:53.677+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:02:53.678+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:02:53.678+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:02:53.735+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:02:53.746+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:02:53.786+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:02:53.786+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:02:53.819+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:02:53.818+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:02:53.846+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.173 seconds
+[2026-01-16T06:03:23.923+0000] {processor.py:157} INFO - Started process (PID=1173) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:03:23.924+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:03:23.925+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:03:23.925+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:03:23.952+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:03:23.959+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:03:23.988+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:03:23.988+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:03:24.011+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:03:24.011+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:03:24.035+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.115 seconds
+[2026-01-16T06:03:54.253+0000] {processor.py:157} INFO - Started process (PID=1185) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:03:54.254+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:03:54.254+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:03:54.254+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:03:54.285+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:03:54.290+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:03:54.322+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:03:54.322+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:03:54.348+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:03:54.348+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:03:54.372+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.122 seconds
+[2026-01-16T06:04:24.459+0000] {processor.py:157} INFO - Started process (PID=1197) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:04:24.459+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:04:24.460+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:04:24.460+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:04:24.489+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:04:24.495+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:04:24.523+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:04:24.522+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:04:24.546+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:04:24.546+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:04:24.567+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.111 seconds
+[2026-01-16T06:04:54.747+0000] {processor.py:157} INFO - Started process (PID=1209) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:04:54.748+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:04:54.749+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:04:54.749+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:04:54.778+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:04:54.784+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:04:54.814+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:04:54.813+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:04:54.839+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:04:54.839+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:04:54.866+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.121 seconds
+[2026-01-16T06:05:24.955+0000] {processor.py:157} INFO - Started process (PID=1221) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:05:24.956+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:05:24.957+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:05:24.957+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:05:24.985+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:05:24.991+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:05:25.019+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:05:25.019+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:05:25.044+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:05:25.043+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:05:25.068+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T06:05:55.254+0000] {processor.py:157} INFO - Started process (PID=1233) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:05:55.255+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:05:55.256+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:05:55.256+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:05:55.286+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:05:55.292+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:05:55.318+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:05:55.318+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:05:55.342+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:05:55.342+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:05:55.365+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.114 seconds
+[2026-01-16T06:06:25.458+0000] {processor.py:157} INFO - Started process (PID=1245) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:06:25.459+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:06:25.461+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:06:25.460+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:06:25.490+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:06:25.496+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:06:25.528+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:06:25.528+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:06:25.556+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:06:25.556+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:06:25.580+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.125 seconds
+[2026-01-16T06:06:55.760+0000] {processor.py:157} INFO - Started process (PID=1257) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:06:55.761+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:06:55.762+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:06:55.762+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:06:55.790+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:06:55.796+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:06:55.825+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:06:55.825+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:06:55.850+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:06:55.850+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:06:55.876+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.118 seconds
+[2026-01-16T06:07:25.996+0000] {processor.py:157} INFO - Started process (PID=1269) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:07:25.997+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:07:25.998+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:07:25.997+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:07:26.026+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:07:26.032+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:07:26.060+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:07:26.060+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:07:26.084+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:07:26.084+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:07:26.108+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.115 seconds
+[2026-01-16T06:07:56.258+0000] {processor.py:157} INFO - Started process (PID=1281) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:07:56.259+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:07:56.260+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:07:56.260+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:07:56.290+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:07:56.295+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:07:56.323+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:07:56.323+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:07:56.348+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:07:56.348+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:07:56.371+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.115 seconds
+[2026-01-16T06:08:26.500+0000] {processor.py:157} INFO - Started process (PID=1294) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:08:26.501+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:08:26.502+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:08:26.501+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:08:26.530+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:08:26.536+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:08:26.564+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:08:26.564+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:08:26.587+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:08:26.586+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:08:26.608+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.111 seconds
+[2026-01-16T06:08:56.786+0000] {processor.py:157} INFO - Started process (PID=1306) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:08:56.787+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:08:56.788+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:08:56.788+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:08:56.816+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:08:56.823+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:08:56.850+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:08:56.850+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:08:56.876+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:08:56.876+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:08:56.899+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T06:09:27.039+0000] {processor.py:157} INFO - Started process (PID=1318) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:09:27.039+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:09:27.041+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:09:27.040+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:09:27.071+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:09:27.078+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:09:27.108+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:09:27.107+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:09:27.134+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:09:27.134+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:09:27.159+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.123 seconds
+[2026-01-16T06:09:57.374+0000] {processor.py:157} INFO - Started process (PID=1330) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:09:57.375+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:09:57.376+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:09:57.376+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:09:57.404+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:09:57.410+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:09:57.437+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:09:57.437+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:09:57.461+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:09:57.461+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:09:57.486+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.114 seconds
+[2026-01-16T06:10:27.798+0000] {processor.py:157} INFO - Started process (PID=1342) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:10:27.799+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:10:27.800+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:10:27.800+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:10:27.830+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:10:27.836+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:10:27.865+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:10:27.865+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:10:27.889+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:10:27.889+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:10:27.913+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.118 seconds
+[2026-01-16T06:10:58.048+0000] {processor.py:157} INFO - Started process (PID=1354) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:10:58.048+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:10:58.050+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:10:58.049+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:10:58.076+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:10:58.083+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:10:58.110+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:10:58.109+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:10:58.135+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:10:58.134+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:10:58.158+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.113 seconds
+[2026-01-16T06:11:28.385+0000] {processor.py:157} INFO - Started process (PID=1366) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:11:28.386+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:11:28.388+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:11:28.387+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:11:28.441+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:11:28.453+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:11:28.487+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:11:28.487+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:11:28.514+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:11:28.514+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:11:28.539+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.158 seconds
+[2026-01-16T06:11:58.609+0000] {processor.py:157} INFO - Started process (PID=1378) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:11:58.610+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:11:58.612+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:11:58.611+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:11:58.641+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:11:58.648+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:11:58.678+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:11:58.678+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:11:58.703+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:11:58.703+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:11:58.727+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.120 seconds
+[2026-01-16T06:12:28.884+0000] {processor.py:157} INFO - Started process (PID=1390) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:12:28.885+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:12:28.886+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:12:28.886+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:12:28.915+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:12:28.921+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:12:28.948+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:12:28.948+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:12:28.973+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:12:28.973+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:12:28.997+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.115 seconds
+[2026-01-16T06:12:59.114+0000] {processor.py:157} INFO - Started process (PID=1403) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:12:59.115+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:12:59.116+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:12:59.116+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:12:59.143+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:12:59.149+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:12:59.178+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:12:59.178+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:12:59.202+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:12:59.202+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:12:59.224+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.113 seconds
+[2026-01-16T06:13:29.390+0000] {processor.py:157} INFO - Started process (PID=1416) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:13:29.391+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:13:29.392+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:13:29.392+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:13:29.424+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:13:29.430+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:13:29.460+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:13:29.459+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:13:29.483+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:13:29.483+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:13:29.506+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T06:13:59.738+0000] {processor.py:157} INFO - Started process (PID=1428) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:13:59.740+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:13:59.742+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:13:59.741+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:13:59.783+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:13:59.790+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:13:59.818+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:13:59.817+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:13:59.840+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:13:59.840+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:13:59.863+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.129 seconds
+[2026-01-16T06:14:29.940+0000] {processor.py:157} INFO - Started process (PID=1440) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:14:29.940+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:14:29.941+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:14:29.941+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:14:29.967+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:14:29.973+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:14:29.999+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:14:29.999+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:14:30.022+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:14:30.022+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:14:30.044+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.107 seconds
+[2026-01-16T06:15:00.323+0000] {processor.py:157} INFO - Started process (PID=1452) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:15:00.325+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:15:00.327+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:15:00.327+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:15:00.383+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:15:00.391+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:15:00.430+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:15:00.429+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:15:00.484+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:15:00.483+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:15:00.543+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.224 seconds
+[2026-01-16T06:15:30.799+0000] {processor.py:157} INFO - Started process (PID=1464) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:15:30.800+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:15:30.801+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:15:30.800+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:15:30.828+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:15:30.835+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:15:30.863+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:15:30.863+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:15:30.888+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:15:30.888+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:15:30.913+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T06:16:01.011+0000] {processor.py:157} INFO - Started process (PID=1476) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:16:01.012+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:16:01.013+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:16:01.013+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:16:01.044+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:16:01.051+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:16:01.084+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:16:01.084+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:16:01.108+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:16:01.108+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:16:01.130+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.122 seconds
+[2026-01-16T06:16:31.317+0000] {processor.py:157} INFO - Started process (PID=1488) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:16:31.318+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:16:31.320+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:16:31.319+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:16:31.368+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:16:31.377+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:16:31.410+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:16:31.410+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:16:31.437+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:16:31.437+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:16:31.471+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.158 seconds
+[2026-01-16T06:17:01.693+0000] {processor.py:157} INFO - Started process (PID=1500) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:17:01.693+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:17:01.695+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:17:01.694+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:17:01.726+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:17:01.732+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:17:01.765+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:17:01.765+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:17:01.794+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:17:01.794+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:17:01.821+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.131 seconds
+[2026-01-16T06:17:31.957+0000] {processor.py:157} INFO - Started process (PID=1512) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:17:31.958+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:17:31.960+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:17:31.960+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:17:32.003+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:17:32.009+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:17:32.036+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:17:32.036+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:17:32.059+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:17:32.059+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:17:32.080+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.129 seconds
+[2026-01-16T06:18:02.202+0000] {processor.py:157} INFO - Started process (PID=1524) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:18:02.203+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:18:02.204+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:18:02.204+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:18:02.231+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:18:02.241+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:18:02.271+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:18:02.270+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:18:02.301+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:18:02.301+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:18:02.323+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.124 seconds
+[2026-01-16T06:18:32.455+0000] {processor.py:157} INFO - Started process (PID=1536) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:18:32.456+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:18:32.457+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:18:32.457+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:18:32.489+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:18:32.495+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:18:32.522+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:18:32.522+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:18:32.550+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:18:32.549+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:18:32.573+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.121 seconds
+[2026-01-16T06:19:02.710+0000] {processor.py:157} INFO - Started process (PID=1548) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:19:02.711+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:19:02.713+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:19:02.712+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:19:02.742+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:19:02.748+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:19:02.777+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:19:02.777+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:19:02.808+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:19:02.808+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:19:02.835+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.127 seconds
+[2026-01-16T06:19:32.972+0000] {processor.py:157} INFO - Started process (PID=1560) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:19:32.973+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:19:32.974+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:19:32.974+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:19:33.007+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:19:33.013+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:19:33.041+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:19:33.041+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:19:33.066+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:19:33.066+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:19:33.091+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.122 seconds
+[2026-01-16T06:20:03.213+0000] {processor.py:157} INFO - Started process (PID=1572) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:20:03.214+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:20:03.216+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:20:03.215+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:20:03.246+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:20:03.253+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:20:03.284+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:20:03.283+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:20:03.309+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:20:03.308+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:20:03.335+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.125 seconds
+[2026-01-16T06:20:33.518+0000] {processor.py:157} INFO - Started process (PID=1584) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:20:33.519+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:20:33.520+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:20:33.519+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:20:33.545+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:20:33.551+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:20:33.577+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:20:33.576+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:20:33.599+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:20:33.598+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:20:33.622+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.106 seconds
+[2026-01-16T06:21:03.726+0000] {processor.py:157} INFO - Started process (PID=1596) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:21:03.727+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:21:03.728+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:21:03.728+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:21:03.756+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:21:03.763+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:21:03.789+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:21:03.789+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:21:03.812+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:21:03.811+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:21:03.835+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.111 seconds
+[2026-01-16T06:21:34.041+0000] {processor.py:157} INFO - Started process (PID=1609) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:21:34.042+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:21:34.043+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:21:34.043+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:21:34.090+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:21:34.100+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:21:34.132+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:21:34.132+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:21:34.155+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:21:34.155+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:21:34.177+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.139 seconds
+[2026-01-16T06:22:04.228+0000] {processor.py:157} INFO - Started process (PID=1621) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:22:04.229+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:22:04.230+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:22:04.230+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:22:04.258+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:22:04.263+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:22:04.294+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:22:04.294+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:22:04.315+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:22:04.315+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:22:04.339+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.113 seconds
+[2026-01-16T06:22:34.591+0000] {processor.py:157} INFO - Started process (PID=1633) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:22:34.592+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:22:34.594+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:22:34.593+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:22:34.621+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:22:34.628+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:22:34.655+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:22:34.655+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:22:34.682+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:22:34.682+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:22:34.711+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.122 seconds
+[2026-01-16T06:23:04.811+0000] {processor.py:157} INFO - Started process (PID=1645) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:23:04.812+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:23:04.813+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:23:04.813+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:23:04.847+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:23:04.853+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:23:04.886+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:23:04.885+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:23:04.916+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:23:04.916+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:23:04.946+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.138 seconds
+[2026-01-16T06:23:35.161+0000] {processor.py:157} INFO - Started process (PID=1657) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:23:35.162+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:23:35.163+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:23:35.162+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:23:35.192+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:23:35.197+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:23:35.226+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:23:35.225+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:23:35.249+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:23:35.249+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:23:35.273+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.115 seconds
+[2026-01-16T06:24:05.371+0000] {processor.py:157} INFO - Started process (PID=1669) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:24:05.372+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:24:05.373+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:24:05.373+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:24:05.403+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:24:05.409+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:24:05.437+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:24:05.437+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:24:05.463+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:24:05.463+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:24:05.487+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T06:24:35.669+0000] {processor.py:157} INFO - Started process (PID=1681) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:24:35.670+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:24:35.672+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:24:35.671+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:24:35.698+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:24:35.704+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:24:35.730+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:24:35.730+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:24:35.752+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:24:35.752+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:24:35.774+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.107 seconds
+[2026-01-16T06:25:05.884+0000] {processor.py:157} INFO - Started process (PID=1693) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:25:05.885+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:25:05.886+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:25:05.886+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:25:05.917+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:25:05.923+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:25:05.952+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:25:05.952+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:25:05.977+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:25:05.977+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:25:06.001+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T06:25:36.175+0000] {processor.py:157} INFO - Started process (PID=1705) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:25:36.175+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:25:36.177+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:25:36.176+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:25:36.207+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:25:36.213+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:25:36.241+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:25:36.240+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:25:36.263+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:25:36.263+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:25:36.287+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.114 seconds
+[2026-01-16T06:26:06.384+0000] {processor.py:157} INFO - Started process (PID=1717) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:26:06.385+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:26:06.386+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:26:06.386+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:26:06.416+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:26:06.423+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:26:06.452+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:26:06.452+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:26:06.478+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:26:06.477+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:26:06.502+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.120 seconds
+[2026-01-16T06:26:36.675+0000] {processor.py:157} INFO - Started process (PID=1729) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:26:36.676+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:26:36.677+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:26:36.677+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:26:36.706+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:26:36.712+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:26:36.740+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:26:36.740+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:26:36.764+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:26:36.764+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:26:36.790+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.117 seconds
+[2026-01-16T06:27:06.878+0000] {processor.py:157} INFO - Started process (PID=1741) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:27:06.879+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:27:06.880+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:27:06.879+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:27:06.914+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:27:06.920+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:27:06.954+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:27:06.954+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:27:06.984+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:27:06.984+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:27:07.012+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.137 seconds
+[2026-01-16T06:27:37.217+0000] {processor.py:157} INFO - Started process (PID=1753) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:27:37.218+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:27:37.219+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:27:37.219+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:27:37.255+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:27:37.265+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:27:37.300+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:27:37.299+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:27:37.334+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:27:37.333+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:27:37.365+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.151 seconds
+[2026-01-16T06:28:07.432+0000] {processor.py:157} INFO - Started process (PID=1765) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:28:07.433+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:28:07.435+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:28:07.434+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:28:07.467+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:28:07.474+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:28:07.505+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:28:07.505+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:28:07.531+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:28:07.531+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:28:07.560+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.131 seconds
+[2026-01-16T06:28:37.759+0000] {processor.py:157} INFO - Started process (PID=1777) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:28:37.760+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:28:37.761+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:28:37.761+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:28:37.789+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:28:37.797+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:28:37.826+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:28:37.826+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:28:37.851+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:28:37.851+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:28:37.873+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T06:29:07.958+0000] {processor.py:157} INFO - Started process (PID=1789) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:29:07.959+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:29:07.961+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:29:07.961+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:29:07.989+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:29:07.995+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:29:08.024+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:29:08.023+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:29:08.049+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:29:08.049+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:29:08.072+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.116 seconds
+[2026-01-16T06:29:38.260+0000] {processor.py:157} INFO - Started process (PID=1801) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:29:38.261+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:29:38.262+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:29:38.262+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:29:38.291+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:29:38.297+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:29:38.326+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:29:38.325+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:29:38.348+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:29:38.348+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:29:38.373+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.115 seconds
+[2026-01-16T06:30:08.459+0000] {processor.py:157} INFO - Started process (PID=1813) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:30:08.460+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:30:08.461+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:30:08.460+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:30:08.490+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:30:08.496+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:30:08.523+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:30:08.523+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:30:08.546+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:30:08.546+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:30:08.570+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.114 seconds
+[2026-01-16T06:30:38.755+0000] {processor.py:157} INFO - Started process (PID=1825) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:30:38.756+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:30:38.757+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:30:38.757+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:30:38.788+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:30:38.794+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:30:38.824+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:30:38.823+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:30:38.853+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:30:38.853+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:30:38.875+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.123 seconds
+[2026-01-16T06:31:08.957+0000] {processor.py:157} INFO - Started process (PID=1837) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:31:08.958+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:31:08.959+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:31:08.959+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:31:08.987+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:31:08.992+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:31:09.021+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:31:09.021+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:31:09.044+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:31:09.044+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:31:09.066+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.112 seconds
+[2026-01-16T06:31:39.289+0000] {processor.py:157} INFO - Started process (PID=1849) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:31:39.290+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:31:39.292+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:31:39.292+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:31:39.357+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:31:39.368+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:31:39.403+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:31:39.403+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:31:39.430+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:31:39.430+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:31:39.453+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.170 seconds
+[2026-01-16T06:32:09.656+0000] {processor.py:157} INFO - Started process (PID=1861) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:32:09.657+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:32:09.658+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:32:09.658+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:32:09.686+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:32:09.692+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:32:09.718+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:32:09.718+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:32:09.744+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:32:09.743+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:32:09.771+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.118 seconds
+[2026-01-16T06:32:39.885+0000] {processor.py:157} INFO - Started process (PID=1873) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:32:39.885+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:32:39.887+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:32:39.887+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:32:39.915+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:32:39.921+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:32:39.952+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:32:39.951+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:32:39.976+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:32:39.975+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:32:40.000+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.118 seconds
+[2026-01-16T06:33:10.173+0000] {processor.py:157} INFO - Started process (PID=1885) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:33:10.174+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:33:10.176+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:33:10.175+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:33:10.203+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:33:10.208+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:33:10.235+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:33:10.235+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:33:10.262+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:33:10.262+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:33:10.290+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.119 seconds
+[2026-01-16T06:33:40.400+0000] {processor.py:157} INFO - Started process (PID=1897) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:33:40.401+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:33:40.402+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:33:40.402+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:33:40.431+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:33:40.438+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:33:40.469+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:33:40.469+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:33:40.496+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:33:40.495+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:33:40.520+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.123 seconds
+[2026-01-16T06:34:10.719+0000] {processor.py:157} INFO - Started process (PID=1909) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:34:10.719+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:34:10.720+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:34:10.720+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:34:10.751+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:34:10.756+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:34:10.782+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:34:10.782+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:34:10.806+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:34:10.806+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:34:10.828+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.111 seconds
+[2026-01-16T06:34:40.925+0000] {processor.py:157} INFO - Started process (PID=1921) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:34:40.926+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:34:40.927+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:34:40.927+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:34:40.957+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:34:40.962+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:34:40.989+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:34:40.989+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:34:41.014+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:34:41.014+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:34:41.035+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.112 seconds
+[2026-01-16T06:35:11.208+0000] {processor.py:157} INFO - Started process (PID=1933) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:35:11.209+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:35:11.210+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:35:11.210+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:35:11.237+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:35:11.243+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:35:11.271+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:35:11.270+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:35:11.294+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:35:11.294+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:35:11.318+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.111 seconds
+[2026-01-16T06:35:41.457+0000] {processor.py:157} INFO - Started process (PID=1945) to work on /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:35:41.458+0000] {processor.py:829} INFO - Processing file /opt/airflow/dags/drift_retrain_dag.py for tasks to queue
+[2026-01-16T06:35:41.459+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:35:41.459+0000] {dagbag.py:539} INFO - Filling up the DagBag from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:35:41.491+0000] {logging_mixin.py:151} WARNING - /home/airflow/.local/lib/python3.10/site-packages/airflow/models/baseoperator.py:436 RemovedInAirflow3Warning: provide_context is deprecated as of 2.0 and is no longer required
+[2026-01-16T06:35:41.501+0000] {processor.py:839} INFO - DAG(s) dict_keys(['drift_monitoring_retrain']) retrieved from /opt/airflow/dags/drift_retrain_dag.py
+[2026-01-16T06:35:41.540+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:35:41.540+0000] {dag.py:2907} INFO - Sync 1 DAGs
+[2026-01-16T06:35:41.564+0000] {logging_mixin.py:151} INFO - [2026-01-16T06:35:41.563+0000] {dag.py:3677} INFO - Setting next_dagrun for drift_monitoring_retrain to 2026-01-16T00:00:00+00:00, run_after=2026-01-17T00:00:00+00:00
+[2026-01-16T06:35:41.590+0000] {processor.py:179} INFO - Processing /opt/airflow/dags/drift_retrain_dag.py took 0.137 seconds

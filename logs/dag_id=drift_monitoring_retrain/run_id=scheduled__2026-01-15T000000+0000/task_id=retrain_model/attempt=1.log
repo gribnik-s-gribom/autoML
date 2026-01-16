@@ -1,0 +1,58 @@
+[2026-01-16T05:43:15.035+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: drift_monitoring_retrain.retrain_model scheduled__2026-01-15T00:00:00+00:00 [queued]>
+[2026-01-16T05:43:15.048+0000] {taskinstance.py:1159} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: drift_monitoring_retrain.retrain_model scheduled__2026-01-15T00:00:00+00:00 [queued]>
+[2026-01-16T05:43:15.048+0000] {taskinstance.py:1361} INFO - Starting attempt 1 of 2
+[2026-01-16T05:43:15.064+0000] {taskinstance.py:1382} INFO - Executing <Task(PythonOperator): retrain_model> on 2026-01-15 00:00:00+00:00
+[2026-01-16T05:43:15.070+0000] {standard_task_runner.py:57} INFO - Started process 241 to run task
+[2026-01-16T05:43:15.073+0000] {standard_task_runner.py:84} INFO - Running: ['***', 'tasks', 'run', 'drift_monitoring_retrain', 'retrain_model', 'scheduled__2026-01-15T00:00:00+00:00', '--job-id', '6', '--raw', '--subdir', 'DAGS_FOLDER/drift_retrain_dag.py', '--cfg-path', '/tmp/tmp0yu2p6ed']
+[2026-01-16T05:43:15.076+0000] {standard_task_runner.py:85} INFO - Job 6: Subtask retrain_model
+[2026-01-16T05:43:15.125+0000] {task_command.py:415} INFO - Running <TaskInstance: drift_monitoring_retrain.retrain_model scheduled__2026-01-15T00:00:00+00:00 [running]> on host 8fb91a397e91
+[2026-01-16T05:43:15.208+0000] {taskinstance.py:1660} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='drift_monitoring_retrain' AIRFLOW_CTX_TASK_ID='retrain_model' AIRFLOW_CTX_EXECUTION_DATE='2026-01-15T00:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-01-15T00:00:00+00:00'
+[2026-01-16T05:43:16.528+0000] {logging_mixin.py:151} INFO - Запуск переобучения из-за показателя дрифта: 1.8445708932719485
+[2026-01-16T05:43:16.557+0000] {logging_mixin.py:151} INFO - Объединённые данные для переобучения: 891 строк (train: 623 + current: 268)
+[2026-01-16T05:43:16.558+0000] {logging_mixin.py:151} INFO - ============================================================
+[2026-01-16T05:43:16.558+0000] {logging_mixin.py:151} INFO - ЗАПУСК ПАЙПЛАЙНА ПЕРЕОБУЧЕНИЯ
+[2026-01-16T05:43:16.559+0000] {logging_mixin.py:151} INFO - ============================================================
+[2026-01-16T05:43:18.004+0000] {font_manager.py:1547} INFO - generated new fontManager
+[2026-01-16T05:43:25.822+0000] {logging_mixin.py:151} INFO - Загружены обучающие данные: 891 строк, 8 столбцов
+[2026-01-16T05:43:25.827+0000] {logging_mixin.py:151} INFO - Обучение с целевой переменной: Survived
+[2026-01-16T05:43:25.828+0000] {logging_mixin.py:151} INFO - Размер данных: (891, 8)
+[2026-01-16T05:43:25.891+0000] {logging_mixin.py:151} WARNING - 2026/01/16 05:43:25 WARNING mlflow.utils.git_utils: Failed to import Git (the Git executable is probably not on your PATH), so Git SHA is not available. Error: Failed to initialize: Bad git executable.
+The git executable must be specified in one of the following ways:
+    - be included in your $PATH
+    - be set via $GIT_PYTHON_GIT_EXECUTABLE
+    - explicitly set via git.refresh(<full-path-to-git-executable>)
+
+All git commands will error until this is rectified.
+
+This initial message can be silenced or aggravated in the future by setting the
+$GIT_PYTHON_REFRESH environment variable. Use one of the following values:
+    - quiet|q|silence|s|silent|none|n|0: for no message or exception
+    - warn|w|warning|log|l|1: for a warning message (logging level CRITICAL, displayed by default)
+    - error|e|exception|raise|r|2: for a raised exception
+
+Example:
+    export GIT_PYTHON_REFRESH=quiet
+[2026-01-16T05:43:25.924+0000] {logging_mixin.py:151} INFO - MLflow Run ID: 135565e054294c59abbe06e943dcd0e0
+[2026-01-16T05:43:29.014+0000] {logging_mixin.py:151} INFO - Сравнение моделей (выбор топ 3 по AUC)...
+[2026-01-16T05:44:25.826+0000] {logging_mixin.py:151} INFO - 
+Результаты сравнения моделей:
+[2026-01-16T05:44:25.829+0000] {logging_mixin.py:151} INFO -                               Model  Accuracy     AUC  Recall   Prec.      F1   Kappa     MCC  TT (Sec)
+lr              Logistic Regression    0.7254  0.7532  0.2816  0.5586  0.3718  0.2206  0.2429     0.113
+lda    Linear Discriminant Analysis    0.7271  0.7532  0.3316  0.5614  0.4143  0.2512  0.2678     0.134
+ridge              Ridge Classifier    0.7238  0.7530  0.2708  0.5516  0.3601  0.2112  0.2337     0.092
+[2026-01-16T05:44:25.852+0000] {logging_mixin.py:151} INFO - Полная таблица сравнения сохранена: /opt/***/models/model_comparison.csv
+[2026-01-16T05:44:26.229+0000] {logging_mixin.py:151} INFO - Transformation Pipeline and Model Successfully Saved
+[2026-01-16T05:44:26.490+0000] {logging_mixin.py:151} INFO - Модель сохранена: /opt/***/models/model_20260116_054426.pkl
+[2026-01-16T05:44:30.583+0000] {logging_mixin.py:151} WARNING - Successfully registered model 'titanic_classifier'.
+[2026-01-16T05:44:30.632+0000] {logging_mixin.py:151} WARNING - 2026/01/16 05:44:30 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: titanic_classifier, version 1
+[2026-01-16T05:44:30.633+0000] {logging_mixin.py:151} WARNING - Created version '1' of model 'titanic_classifier'.
+[2026-01-16T05:44:30.634+0000] {logging_mixin.py:151} INFO - 
+Модель зарегистрирована как: titanic_classifier
+[2026-01-16T05:44:30.655+0000] {logging_mixin.py:151} INFO - 
+============================================================
+[2026-01-16T05:44:30.655+0000] {logging_mixin.py:151} INFO - ПЕРЕОБУЧЕНИЕ УСПЕШНО ЗАВЕРШЕНО
+[2026-01-16T05:44:30.656+0000] {logging_mixin.py:151} INFO - ============================================================
+[2026-01-16T05:44:30.683+0000] {python.py:194} INFO - Done. Returned value was: {'status': 'success', 'run_id': '135565e054294c59abbe06e943dcd0e0', 'model_name': 'titanic_classifier', 'metrics': {'Model': 'Logistic Regression', 'Accuracy': 0.7254, 'AUC': 0.7532, 'Recall': 0.2816, 'Prec.': 0.5586, 'F1': 0.3718, 'Kappa': 0.2206, 'MCC': 0.2429, 'TT (Sec)': 0.113}, 'timestamp': '2026-01-16T05:43:16.559546', 'data_version': 'v_20260116', 'drift_score': 1.8445708932719485}
+[2026-01-16T05:44:30.704+0000] {taskinstance.py:1400} INFO - Marking task as SUCCESS. dag_id=drift_monitoring_retrain, task_id=retrain_model, execution_date=20260115T000000, start_date=20260116T054315, end_date=20260116T054430
+[2026-01-16T05:44:30.767+0000] {local_task_job_runner.py:228} INFO - Task exited with return code 0
+[2026-01-16T05:44:30.795+0000] {taskinstance.py:2784} INFO - 1 downstream tasks scheduled from follow-on schedule check
